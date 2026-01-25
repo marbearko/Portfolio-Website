@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marion Krowczyk | Google UX Design</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="favicons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg" />
+    <link rel="shortcut icon" href="favicons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png" />
+    <link rel="manifest" href="favicons/site.webmanifest" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <button class="hamburger-menu" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <!-- Theme Toggle for Mobile -->
+            <button id="theme-toggle-mobile" class="theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#experience" class="nav-link">Experience</a>
+                <a href="index.html#projects" class="nav-link">Projects</a>
+                <!--<a href="about.html" class="nav-link">About</a>-->
+                <!-- Theme Toggle for Desktop -->
+                <button id="theme-toggle-desktop" class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Case Study Hero -->
+        <section class="case-study-hero">
+            <div class="case-study-hero-wrapper">
+                <h1>Google UX Design Specialization</h1>
+                <p class="case-study-hero-description">Through three hands-on UX projects, this certification sparked my
+                    interest in UI/UX design while building a foundation in research, accessibility, and responsive
+                    design.</p>
+                <div class="meta-cards-container">
+                    <div class="meta-card">
+                        <h3>TIMELINE</h3>
+                        <p>June 2023 - August 2023</p>
+                    </div>
+                    <div class="meta-card">
+                        <h3>ROLE</h3>
+                        <p>UI/UX Researcher & Designer</p>
+                    </div>
+                    <div class="meta-card">
+                        <h3>TOOLS</h3>
+                        <p>Figma, Adobe XD</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Journey -->
+        <section class="learning-journey">
+            <h2>My Learning Journey</h2>
+            <p>Throughout the Google UX Design Specialization, I developed a comprehensive understanding of the UX
+                design process from initial research to final prototypes. Each project built upon the previous one,
+                allowing me to refine my skills and deepen my understanding of user-centered design principles.</p>
+
+            <div class="learning-project-row">
+                <p>Starting with <strong>Fulla Beans Cafe</strong>, I learned the fundamentals of user research, empathy
+                    building, and the critical importance of accessibility in design. This project taught me that
+                    designing for users with disabilities and diverse needs isn't an afterthought—it's essential from
+                    the very beginning.</p>
+                <a href="#project-1" class="arrow-link" aria-label="Go to Fulla Beans Cafe Project"></a>
+            </div>
+
+            <div class="learning-project-row">
+                <p>With <strong>UniNet Connect</strong>, I expanded into responsive web design and tackled complex
+                    information architecture. I learned that the first design isn't always the best solution, and that
+                    iteration based on user feedback is key to creating intuitive experiences across multiple device
+                    types.</p>
+                <a href="#project-2" class="arrow-link" aria-label="Go to UniNet Connect Project"></a>
+            </div>
+
+            <div class="learning-project-row">
+                <p>Finally, <strong>Medify</strong> brought everything together. This project challenged my initial
+                    assumptions and reinforced that users often need more robust solutions than we initially imagine. I
+                    learned that conducting usability studies at every stage of development dramatically increases the
+                    chances of creating a successful product.</p>
+                <a href="#project-3" class="arrow-link" aria-label="Go to Medify Project"></a>
+            </div>
+
+            <div class="key-insight-card">
+                <h3>KEY INSIGHT</h3>
+                <p>The most valuable lesson across all three projects was learning to practice empathy with users
+                    through personas, user journeys, and continuous feedback. Both positive and negative feedback
+                    consistently improved my designs and made them more user-focused.</p>
+            </div>
+        </section>
+
+        <!-- Project 1: Fulla Beans Cafe -->
+        <section id="project-1" class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Project 1: Fulla Beans Cafe Ordering App</h2>
+                    <p class="case-study-project-subtitle">My first dive into UX design fundamentals</p>
+                </div>
+
+                <div class="case-study-challenge-box">
+                    <h3>The Challenge</h3>
+                    <ul>
+                        <li>Busy workers and commuters lack the time to visit sit-down cafes or wait in long lines</li>
+                        <li>Customers with disabilities, language barriers, or social anxiety are deterred from local
+                            shops due to lack of accommodations</li>
+                        <li>Existing cafe apps don't prioritize accessibility options for diverse users</li>
+                    </ul>
+                </div>
+
+                <h4>My Approach & Key Learnings</h4>
+                <p>I began by conducting user interviews to build empathy and understand the real needs of cafe
+                    customers. This research revealed two primary user groups: busy professionals who value their time,
+                    and individuals who face barriers to in-person ordering.</p>
+
+                <p>I created two personas—<strong>Emma</strong>, a busy nursing student who needs to maximize her break
+                    time, and <strong>Alex</strong>, a software engineer with social anxiety and a visual impairment who
+                    needs a stress-free ordering experience. These personas guided every design decision throughout the
+                    project.</p>
+
+                <p>Through two rounds of usability testing (low-fidelity and high-fidelity), I learned that:</p>
+                <ul>
+                    <li>Buttons need sufficient contrast and size to stand out</li>
+                    <li>Negative space is crucial for readability and reducing cognitive load</li>
+                    <li>Users want detailed information (prices, descriptions, images) when ordering</li>
+                    <li>Accessibility settings should be easily accessible from every page</li>
+                </ul>
+
+                <h4>Design Highlights</h4>
+                <ul>
+                    <li><strong>Accessibility-first approach:</strong> Quick access button to accessibility settings
+                        on most pages</li>
+                    <li><strong>Visual clarity:</strong> Imagery provided for each drink with detailed descriptions
+                    </li>
+                    <li><strong>Customization options:</strong> Adjustable text size for users with visual
+                        impairments</li>
+                    <li><strong>Intuitive navigation:</strong> Simple navigation bar focused on easy, uncomplicated
+                        use</li>
+                    <li><strong>Order flexibility:</strong> Users can order ahead for pickup or from their table
+                        seat</li>
+                </ul>
+
+                <div class="project-mockup-large">
+                    <img src="assets/fullabeans-mockups.png" alt="Fulla Beans Cafe App">
+                </div>
+                <span class="project-mockup-subtitle">Key mockups for Fulla Beans Cafe App</span>
+
+                <h4>Impact</h4>
+                <p>The Fulla Beans Cafe app helps customers feel included and provides a way to order quickly while
+                    skipping lines. The design accommodates users with disabilities, anxiety, and time constraints.</p>
+
+            </div>
+        </section>
+
+        <!-- Project 2: UniNet Connect -->
+        <section id="project-2" class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Project 2: UniNet Connect - University Networking Site</h2>
+                    <p class="case-study-project-subtitle">Expanding into responsive web design</p>
+                </div>
+
+                <div class="case-study-challenge-box">
+                    <h3>The Challenge</h3>
+                    <ul>
+                        <li>University students struggle to balance academics, social life, and career development</li>
+                        <li>Existing networking platforms (like Handshake and LinkedIn) are confusing and don't meet
+                            student-specific needs</li>
+                        <li>Students prefer peer-to-peer help over formal tutoring but lack a platform to connect</li>
+                        <li>Current university networking apps are difficult to navigate</li>
+                    </ul>
+                </div>
+
+                <h4>My Approach & Key Learnings</h4>
+                <p>I interviewed 5 university students (aged 19-23) using a Google Form to understand their challenges
+                    with social life, academics, and career development. All participants expressed that they hadn't
+                    found a networking app that catered to their specific needs.</p>
+
+                <p>I conducted a competitive audit of <strong>Handshake</strong> (indirect competitor) and
+                    <strong>LinkedIn Learning</strong> (direct competitor) to identify gaps in the market. This revealed
+                    opportunities to create an "all-in-one" website that combines networking, academics, and career
+                    development—something neither competitor offered.
+                </p>
+
+                <p>This project introduced me to <strong>responsive web design</strong>. I created wireframes and
+                    mockups for desktop, tablet, and mobile versions, learning how to adapt complex information
+                    architecture across different screen sizes while maintaining usability.</p>
+
+                <p>The usability study revealed critical insights:</p>
+                <ul>
+                    <li>The Resources page layout was too cluttered and needed visual appeal</li>
+                    <li>The "Upcoming Events" label misled users—it needed clearer labeling</li>
+                    <li>Users expected a "back" button for intuitive navigation</li>
+                </ul>
+
+                <h4>Design Highlights</h4>
+                <ul>
+                    <li><strong>Responsive layouts:</strong> Designed for desktop, tablet, and mobile devices with
+                        thoughtful information hierarchy</li>
+                    <li><strong>Simplified navigation:</strong> Created a clear sitemap to organize complex features
+                        while keeping navigation simple</li>
+                    <li><strong>Visual improvements:</strong> Transformed cluttered pages into visually appealing,
+                        scannable layouts</li>
+                    <li><strong>All-in-one platform:</strong> Combined networking, academic resources, peer
+                        tutoring, and career development seminars</li>
+                    <li><strong>Accessibility features:</strong> Settings page, high contrast colors, and screen
+                        reader compatibility</li>
+                </ul>
+
+                <div class="project-mockup-large">
+                    <img src="assets/uninet-mockups.png" alt="UniNet Connect Website">
+                </div>
+                <span class="project-mockup-subtitle">Responsive design variations for UniNet Connect</span>
+
+                <h4>Impact</h4>
+                <p>UniNet Connect addresses gaps in existing platforms by providing university students with a
+                    comprehensive tool to broaden their horizons professionally and socially. The platform helps shy
+                    students step out of their comfort zone and prepare for the real world through peer connections,
+                    study groups, and professional development resources.</p>
+            </div>
+        </section>
+
+        <!-- Project 3: Medify -->
+        <section id="project-3" class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Project 3: Medify - Medication Reminder App & Responsive
+                        Website</h2>
+                    <p class="case-study-project-subtitle">Bringing it all together by designing for social good</p>
+                </div>
+
+                <div class="case-study-challenge-box">
+                    <h3>The Challenge</h3>
+                    <ul>
+                        <li>Medication non-adherence poses significant health risks to users worldwide</li>
+                        <li>Need for an inclusive, easy-to-use tool that bridges generational gaps in medication
+                            management</li>
+                        <li>Existing solutions lack advanced customization and intuitive scheduling features</li>
+                        <li>Users of all ages and technology proficiency levels need to manage complex medication
+                            schedules</li>
+                    </ul>
+                </div>
+
+                <h4>My Approach & Key Learnings</h4>
+                <p>This project challenged my initial assumptions from the very beginning. I entered the research phase
+                    believing users primarily needed simple reminders with minimal customization. However, through
+                    interviews and usability testing with a diverse group of potential users, I discovered they desired
+                    a much more robust solution.</p>
+
+                <p>I created two personas: <strong>Sarah</strong>, a retiree who values independence and needs easy
+                    smartphone setup, and <strong>Alex</strong>, a busy software engineer managing a chronic condition
+                    who needs to balance work, family, and health commitments.</p>
+
+                <p>I conducted a competitive audit of <strong>Medisafe</strong> and <strong>MyChart</strong>, which
+                    helped identify opportunities to tailor the app to more users through accessibility features and
+                    create a seamless experience across multiple devices.</p>
+
+                <p>Through multiple rounds of usability testing, I learned that:</p>
+                <ul>
+                    <li>Users had trouble editing reminders and intuitively finding pages</li>
+                    <li>The homepage calendar needed to be interactive, not just display-only</li>
+                    <li>Users wanted more customization options for medication reminders</li>
+                    <li>A medication history page was essential for tracking past medications</li>
+                    <li>Clear explanations were needed for features like tracking and schedule sharing</li>
+                </ul>
+
+                <h4>Design Highlights</h4>
+                <ul>
+                    <li><strong>Comprehensive medication management:</strong> Daily reminders, weekly schedules, and
+                        medication history tracking</li>
+                    <li><strong>Advanced customization:</strong> Visual and intuitive options for editing reminders
+                        based on user feedback</li>
+                    <li><strong>Interactive calendar:</strong> Redesigned weekly schedule page with interactive
+                        elements</li>
+                    <li><strong>Responsive design:</strong> Seamless experience across mobile, tablet, and desktop
+                        devices</li>
+                    <li><strong>Accessibility settings:</strong> Dedicated page for users with disabilities or
+                        visual impairments</li>
+                    <li><strong>Clear navigation:</strong> Simple navigation bar focused on easy, uncomplicated use
+                        for all age groups</li>
+                </ul>
+
+                <div class="project-mockup-large">
+                    <img src="assets/medify-mockups.png" alt="Medify App">
+                </div>
+                <span class="project-mockup-subtitle">Medify homepage and responsive layouts</span>
+
+                <h4>Impact</h4>
+                <p>During usability studies, <strong>all participants expressed a desire for the Medify app to come to
+                        market</strong>. The app has the potential to deliver a positive societal impact by aiding a
+                    diverse range of individuals spanning all age groups in managing their medication schedules
+                    effectively and safely.</p>
+
+                <p>Medify addresses the critical issue of medication non-adherence by focusing on user-centricity and
+                    inclusivity, ultimately contributing to the overall well-being of individuals managing complex
+                    health needs.</p>
+            </div>
+        </section>
+
+        <!-- Takeaways & Skills Section -->
+        <section class="project-overview">
+            <h2>Key Takeaways & Skills Developed</h2>
+            <div class="overview-grid">
+                <div class="takeaway-card">
+                    <h3>What I Learned</h3>
+                    <ul>
+                        <li><strong>The power of iteration:</strong> User feedback consistently improves designs and
+                            makes
+                            them more user-focused</li>
+                        <li><strong>Accessibility first:</strong> Designing for users with disabilities should be
+                            considered from the start, not added later</li>
+                        <li><strong>Challenge assumptions:</strong> Initial assumptions often shift through
+                            research—users
+                            may need more robust solutions than anticipated</li>
+                        <li><strong>Test early and often:</strong> Usability studies at every stage increase chances of
+                            success</li>
+                        <li><strong>Empathy is essential:</strong> Personas and user journeys are critical for starting
+                            any
+                            UX project</li>
+                        <li><strong>First design isn't final:</strong> The first design may not be the best
+                            solution—iteration is key</li>
+                        <li><strong>Responsive thinking:</strong> Designing for multiple devices requires thoughtful
+                            information architecture</li>
+                    </ul>
+                </div>
+                <div class="takeaway-card">
+                    <h3>Core UX Skills</h3>
+                    <div class="skills-tags">
+                        <span class="tag">User Research</span>
+                        <span class="tag">Empathy Building</span>
+                        <span class="tag">Persona Creation</span>
+                        <span class="tag">User Journey Mapping</span>
+                        <span class="tag">Competitive Analysis</span>
+                        <span class="tag">Wireframing</span>
+                        <span class="tag">Prototyping</span>
+                        <span class="tag">Usability Testing</span>
+                        <span class="tag">Iteration</span>
+                        <span class="tag">Accessibility Design</span>
+                        <span class="tag">Responsive Web Design</span>
+                        <span class="tag">Information Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h3 class="footer-cta">Interested in working together?</h3>
+                <p class="footer-description">
+                    I’m currently open to new opportunities. Questions or just want to say hi? I’d love to connect with
+                    you!
+                </p>
+                <p class="copyright">@2026 All rights reserved. Made with <span
+                        style="color:var(--accent-color)">♥</span> by Marion.</p>
+            </div>
+            <div class="footer-right">
+                <a href="mailto:marion@krowczyk.com" class="social-button" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Say Hello</span>
+                </a>
+                <a href="https://www.linkedin.com/in/marionkrowczyk/" target="_blank" class="social-button"
+                    aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>Connect on LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

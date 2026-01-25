@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CaloriMe Case Study | Marion Krowczyk</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="favicons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg" />
+    <link rel="shortcut icon" href="favicons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png" />
+    <link rel="manifest" href="favicons/site.webmanifest" />
+</head>
+
+<body class="calorime-case-study">
+    <nav class="navbar">
+        <div class="nav-content">
+            <button class="hamburger-menu" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <!-- Theme Toggle for Mobile -->
+            <button id="theme-toggle-mobile" class="theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="index.html#experience" class="nav-link">Experience</a>
+                <a href="index.html#projects" class="nav-link">Projects</a>
+                <!--<a href="about.html" class="nav-link">About</a>-->
+                <!-- Theme Toggle for Desktop -->
+                <button id="theme-toggle-desktop" class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Case Study Hero -->
+        <section class="case-study-hero">
+            <div class="case-study-hero-wrapper">
+                <h1>CaloriMe Mobile App</h1>
+                <p class="case-study-hero-description">An AI-powered calorie tracking app designed to support healthy
+                    habits through gamification and community-driven motivation.</p>
+                <div class="meta-cards-container">
+                    <div class="meta-card">
+                        <h3>TIMELINE</h3>
+                        <p>Spring 2025</p>
+                    </div>
+                    <div class="meta-card">
+                        <h3>ROLE</h3>
+                        <p>Brand Designer, UI/UX Researcher & Designer</p>
+                    </div>
+                    <div class="meta-card">
+                        <h3>TOOLS</h3>
+                        <p>Figma, Adobe Illustrator</p>
+                    </div>
+                </div>
+
+                <div class="mockup-container">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-cover.jpg" alt="CaloriMe" class="project-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Project Overview -->
+        <section class="project-overview">
+            <h2>Project Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <h3>THE PROBLEM</h3>
+                    <ul>
+                        <li>Most fitness apps overwhelm users with complex data or fail to engage them with boring
+                            interfaces</li>
+                        <li>Barcode scanners often fall short due to incomplete food databases</li>
+                        <li>Manual entry is time-consuming and discouraging</li>
+                        <li>Users struggle to stay consistent and motivated in their tracking habits</li>
+                    </ul>
+                </div>
+                <div class="overview-card">
+                    <h3>THE SOLUTION</h3>
+                    <ul>
+                        <li>AI-powered scanner that identifies meals and calculates macros instantly</li>
+                        <li>Gamification through consistency rewards and challenges</li>
+                        <li>Community support for accountability and motivation</li>
+                        <li>Clean, engaging interface that balances simplicity with depth</li>
+                    </ul>
+                </div>
+                <div class="overview-card">
+                    <h3>USER GOALS</h3>
+                    <ul>
+                        <li>Log meals quickly and accurately without tedious manual entry</li>
+                        <li>Stay consistent and motivated in food tracking</li>
+                        <li>View progress trends and analytics over time</li>
+                        <li>Connect with a supportive community for accountability</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Design Process -->
+        <section class="full-width-image-section">
+            <img src="assets/design-process.png" alt="Design Process Framework">
+        </section>
+
+        <!-- Phase 1: Research & Discovery -->
+        <section class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Phase 1: Research & Discovery</h2>
+                </div>
+
+                <h4>Competitive Analysis</h4>
+                <p>I conducted a comprehensive competitive analysis examining fitness and nutrition apps within the same
+                    market sector. This research revealed critical gaps in the market and opportunities for
+                    differentiation.</p>
+
+                <h5>Direct Competitors</h5>
+
+                <div class="competitor-grid">
+                    <!-- MyFitnessPal -->
+                    <div class="competitor-card">
+                        <h3>MyFitnessPal</h3>
+                        <div class="competitor-rating">
+                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                        </div>
+                        <h4 class="card-subtitle">Strengths:</h4>
+                        <ul>
+                            <li>Extensive food database</li>
+                            <li>Integration with multiple fitness platforms</li>
+                        </ul>
+                        <h4 class="card-subtitle">Weaknesses:</h4>
+                        <ul>
+                            <li>Previously free features now paywalled</li>
+                            <li>Overwhelming UI with too many features</li>
+                            <li>Incomplete barcode database</li>
+                        </ul>
+                    </div>
+
+                    <!-- Cronometer -->
+                    <div class="competitor-card">
+                        <h3>Cronometer</h3>
+                        <div class="competitor-rating">
+                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                        </div>
+                        <h4 class="card-subtitle">Strengths:</h4>
+                        <ul>
+                            <li>Emphasis on data accuracy</li>
+                            <li>Detailed micronutrient tracking</li>
+                            <li>Curated, verified food database</li>
+                        </ul>
+                        <h4 class="card-subtitle">Weaknesses:</h4>
+                        <ul>
+                            <li>Less intuitive interface</li>
+                            <li>Many features require premium subscription</li>
+                            <li>Constant distracting advertisements</li>
+                        </ul>
+                    </div>
+
+                    <!-- Lifesum -->
+                    <div class="competitor-card">
+                        <h3>Lifesum</h3>
+                        <div class="competitor-rating">
+                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i></span>
+                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                        </div>
+                        <h4 class="card-subtitle">Strengths:</h4>
+                        <ul>
+                            <li>Visually appealing interface</li>
+                            <li>Focus on holistic health including mental well-being</li>
+                        </ul>
+                        <h4 class="card-subtitle">Weaknesses:</h4>
+                        <ul>
+                            <li>Limited free features</li>
+                            <li>Lacks advanced customization for micronutrient tracking</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h5>Indirect Competitors</h5>
+                <div class="competitor-grid">
+                    <!-- Habitica -->
+                    <div class="competitor-card">
+                        <h3>Habitica</h3>
+                        <div class="competitor-rating">
+                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                        </div>
+                        <h4 class="card-subtitle">Strengths:</h4>
+                        <ul>
+                            <li>Unique gamification approach</li>
+                            <li>Strong community support fosters accountability</li>
+                        </ul>
+                        <h4 class="card-subtitle">Weaknesses:</h4>
+                        <ul>
+                            <li>Not specifically designed for fitness or nutrition</li>
+                            <li>RPG-style system can be overwhelming for users wanting simple tracking</li>
+                        </ul>
+                    </div>
+
+                    <!-- Fitbit -->
+                    <div class="competitor-card">
+                        <h3>Fitbit</h3>
+                        <div class="competitor-rating">
+                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-regular fa-star"></i></span>
+                        </div>
+                        <h4 class="card-subtitle">Strengths:</h4>
+                        <ul>
+                            <li>Automatic exercise detection</li>
+                            <li>Strong community features</li>
+                        </ul>
+                        <h4 class="card-subtitle">Weaknesses:</h4>
+                        <ul>
+                            <li>Calorie burn estimations not always accurate</li>
+                            <li>Inconsistent integration with other apps</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- COMPETITOR CARDS -->
+
+                <div class="key-insight-card">
+                    <h3>KEY FINDINGS</h3>
+                    <p>Most competitors lock essential features behind paywalls, and while some prioritize design or
+                        data accuracy, few successfully balance both usability and reliability. Social and motivational
+                        features boost engagement, though some lack built-in tracking tools. These findings reveal a gap
+                        in the market for an app that offers accurate, intuitive tracking paired with engaging, gamified
+                        nutrition features.</p>
+                </div>
+
+                <!-- Visual Research -->
+                <h4>Visual Research</h4>
+                <div class="split-container">
+                    <div class="split-container-text">
+                        <p>To guide the visual direction of CaloriMe, I conducted visual research by exploring apps with
+                            clean,
+                            intuitive interfaces that still felt engaging and dynamic. I focused on products that
+                            balanced
+                            simplicity with personality—prioritizing ease of navigation, playful visual elements, and
+                            well-structured layouts.
+                            I also took note of how similar apps presented features like food logging, progress
+                            tracking, and
+                            community interaction, using these references to inform and refine my own design approach.
+                        </p>
+                    </div>
+                    <div class="split-container-image">
+                        <img src="assets/calorime-research.png" alt="Visual Research Collage">
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <!-- User Research & Persona -->
+                <h4>User Research & Persona</h4>
+                <p>Following the competitive analysis, I conducted user interviews with individuals who had experience
+                    using fitness or calorie-tracking apps. By analyzing their feedback, I identified common pain points
+                    and goals, which I then combined into a single representative user persona.</p>
+                <div class="mockup-container transparent-mockup">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-persona.png" alt="Jamie: CaloriMe Persona" class="project-image">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Phase 2: Define & Ideate -->
+        <section class=case-study-project>
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Phase 2: Define & Ideate</h2>
+                </div>
+
+                <h4>User Task Flows</h4>
+                <p>Based on the user persona and key goals, I developed task flows to map out how users would navigate
+                    the app to complete core actions efficiently and intuitively.</p>
+
+                <div class="mockup-container transparent-mockup">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-user-flows.png" alt="CaloriMe User Flows" class="project-image">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Phase 3: Branding & Visual Identity -->
+        <section class=case-study-project>
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Phase 3: Branding & Visual Identity</h2>
+                </div>
+
+                <h4>Typographic Exploration & Logotype Development</h4>
+                <p>The branding process for CaloriMe began with sketching potential logos and typeface exploration.
+                    Through experimentation, these initial concepts were refined into clean vector graphics that
+                    established the foundation for the app's visual identity.
+                    After exploring and refining a range of digital concepts—including logos, icons, and color
+                    palettes—I finalized a design that reflects the core values of the app. The selected color palette
+                    and typography were intentionally chosen to evoke a sense of energy, wellness, and simplicity,
+                    aligning with CaloriMe’s goal of making healthy habits both accessible and motivating.</p>
+
+                <div class="mockup-container transparent-mockup">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-branding.png" alt="CaloriMe User Flows" class="project-image">
+                    </div>
+                </div>
+
+                <h4>Final Brand Identity</h4>
+                <p>The final logo and app icon feature a circular design divided into four colored quadrants,
+                    representing balanced nutrition with visual elements of different food groups. The warm, energetic
+                    color palette combined with friendly typography creates an approachable yet professional brand
+                    identity that resonates with health-conscious users.</p>
+
+                <div class="mockup-container transparent-mockup">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-logo.png" alt="CaloriMe Logo" class="project-image">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Visual Design -->
+        <section class="full-width-image-section">
+            <img src="assets/visual-design.png" alt="Visual Design">
+        </section>
+
+        <!-- Phase 4: Wireframing & Prototyping -->
+        <section class=case-study-project>
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Phase 4: Wireframing & Prototyping</h2>
+                </div>
+
+                <h4>Low-Fidelity Wireframe Sketches</h4>
+                <div class="split-container wireframe-split">
+                    <div class="split-container-text">
+                        <p>With the task flows in place, the next step was creating low-fidelity wireframe sketches to
+                            visualize
+                            the app's layout and structure, focusing on functionality and user flow before refining
+                            visual
+                            details.</p>
+                        <p>I created hand-drawn sketches for all major task flows:</p>
+                        <ul>
+                            <li>Meal logging with AI scanner: Home → Camera → Analysis/Edit → Home (with added meal)
+                            </li>
+                            <li>Adding friends and joining challenges: Home → Friends/Challenges → Friend Profile →
+                                Challenge
+                            </li>
+                            <li>Viewing progress analytics: Home → Profile → Progress (weekly/monthly views)</li>
+                            <li>Redeeming rewards: Home → Notifications → Rewards → Reward Details</li>
+                        </ul>
+                    </div>
+                    <div class="split-container-image">
+                        <img src="assets/calorime-wireframes.png" alt="Low-Fidelity Wireframe Sketches">
+                    </div>
+                </div>
+
+                <h4>Digital Wireframes</h4>
+                <p>Next, I translated my low-fidelity sketches into digital wireframes using Figma. I designed 13
+                    screens in total, with 8 key screens showcased. Using a grayscale approach helped keep the emphasis
+                    on layout, hierarchy, and user flow—allowing functionality to take center stage without the
+                    distraction of color or detailed visuals.</p>
+                <p>I aimed to preserve a minimalist aesthetic throughout the wireframes to reflect the app's
+                    overall design goals of simplicity and ease of use.</p>
+                <h5>Key Wireframe Screens</h5>
+                <div class="mockup-container transparent-mockup">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-lofi-mockups.png" alt="CaloriMe Low-Fidelity Mockups"
+                            class="project-image">
+                    </div>
+                </div>
+
+                <div class="key-insight-card">
+                    <h3>DESIGN PRINCIPLE</h3>
+                    <p>The wireframes prioritized clean information hierarchy, intuitive navigation patterns, consistent
+                        component placement, and accessibility considerations—all essential for creating a user-friendly
+                        experience.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 5: Visual Design & High-Fidelity Prototypes -->
+        <section class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Phase 5: Visual Design & High-Fidelity Prototypes</h2>
+                </div>
+                <h4>Design System Development</h4>
+                <p>During the high-fidelity design phase, I refined the layout and visual elements based on both
+                    functionality and aesthetic goals. I began by building out a complete design system in Figma,
+                    including buttons, interactive charts, and UI components.
+
+                    From there, I layered color and typography over my low-fidelity wireframes, using the pre-made
+                    components to ensure consistency across screens.</p>
+
+                <h5>Component Library</h5>
+                <div class="mockup-container transparent-mockup">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-design-system.png" alt="CaloriMe Design System" class="project-image">
+                    </div>
+                </div>
+
+                <h4>High-Fidelity Screens</h4>
+                <p class="prototype-link">
+                    Access the Figma mobile app prototype <a
+                        href="https://www.figma.com/proto/uzGuRCcMFEkEUNPXlSTjoA/CaloriMe?node-id=261-1335&t=GPIx3oSS6pJ6lbah-1"
+                        target="_blank">here</a>
+                </p>
+                <div class="mockup-container transparent-mockup">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-hifi-mockups.png" alt="CaloriMe High-Fidelity Mockups"
+                            class="project-image">
+                    </div>
+                </div>
+
+
+                <div class="key-insight-card">
+                    <h3>DESIGN CONSISTENCY</h3>
+                    <p>Throughout the high-fidelity design phase, I maintained clean white backgrounds with strategic
+                        color integration for visual interest. Consistent component usage across all screens created a
+                        cohesive, modern, and approachable aesthetic that aligns with CaloriMe's brand values.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Design Challenges & Solutions -->
+        <section class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Design Challenges & Solutions</h2>
+                </div>
+
+                <div class="case-study-challenge-box">
+                    <h3>Challenge 1: Color Balance</h3>
+                    <p><strong>Problem:</strong> Most of the app uses white backgrounds for a clean, modern feel. It was
+                        difficult to
+                        integrate enough color to keep the interface visually engaging without overwhelming users.
+                        <br>
+                        <strong>Solution:</strong> I used colorful icons, selective accents, and color-coded visuals to
+                        add energy where it mattered, balancing playful elements with white space to maintain a clean,
+                        approachable interface.
+                    </p>
+                </div>
+                <div class="case-study-challenge-box">
+                    <h3>Challenge 2: Simplicity vs. Depth</h3>
+                    <p><strong>Problem:</strong> Users like Jamie want depth and detailed information but get
+                        overwhelmed by too much information presented at once.
+                        <br>
+                        <strong>Solution:</strong> I applied progressive disclosure and clear visual hierarchy to
+                        surface key information first, with expandable sections that let users explore deeper analytics
+                        without overwhelming the interface.
+                    </p>
+                </div>
+                <div class="case-study-challenge-box">
+                    <h3>Challenge 3: Engagement & Consistency</h3>
+                    <p><strong>Problem:</strong> Users struggle to maintain tracking habits over time, leading to
+                        abandoned apps and
+                        failed fitness goals.
+                        <br>
+                        <strong>Solution:</strong> I combined gamification, social accountability, and visual progress
+                        tracking to keep users motivated, while an AI-powered quick-log feature reduces friction and
+                        supports long-term consistency.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Responsive Design Extension -->
+        <section class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Responsive Design Extension</h2>
+                </div>
+                <p>In addition to the mobile app, I designed a responsive landing page for desktop and tablet devices.
+                    The landing page serves as a marketing tool to attract new users and clearly communicate CaloriMe's
+                    value proposition.</p>
+                <div class="mockup-container transparent-mockup">
+                    <div class="mockup-placeholder">
+                        <img src="assets/calorime-responsive-design.png" alt="CaloriMe Responsive Design"
+                            class="project-image">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Impact & Results -->
+        <section class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Impact & Results</h2>
+                </div>
+                <div class="overview-grid">
+                    <div class="takeaway-card">
+                        <h3>User-Centered Solution</h3>
+                        <ul>
+                            <li>Addresses real pain points identified in user research</li>
+                            <li>Balances simplicity with engaging features</li>
+                            <li>More intuitive than competitors (who average 3/5 stars)</li>
+                            <li>No paywall for essential features</li>
+                            <li>Designed specifically for users like Jamie who want depth without overwhelm</li>
+                        </ul>
+                    </div>
+                    <div class="takeaway-card">
+                        <h3>Market Differentiation</h3>
+                        <ul>
+                            <li><strong>AI-powered scanning:</strong> More reliable than traditional barcode scanners
+                            </li>
+                            <li><strong>Strong gamification:</strong> Challenges and rewards keep users engaged</li>
+                            <li><strong>Community features:</strong> Social accountability and support</li>
+                            <li><strong>Polished aesthetic:</strong> Modern, clean design that stands out</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="key-insight-card">
+                    <h3>POTENTIAL IMPACT</h3>
+                    <p>CaloriMe has the potential to help users build lasting healthy habits by reducing friction in
+                        calorie tracking, increasing consistency through motivation and gamification, and creating a
+                        supportive fitness community. By addressing the key pain points that cause users to abandon
+                        other fitness apps, CaloriMe can make a meaningful difference in users' health journeys.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- Takeaways & Skills Section -->
+        <section class="project-overview">
+            <h2>Key Takeaways & Skills Developed</h2>
+            <div class="overview-grid">
+                <div class="takeaway-card">
+                    <h3>What I Learned</h3>
+                    <ul>
+                        <li><strong>Competitive analysis is crucial:</strong> Understanding market gaps informed the
+                            unique feature set and helped identify opportunities for differentiation</li>
+                        <li><strong>User research drives design:</strong> Jamie's pain points directly shaped core
+                            features like the AI scanner and gamification elements</li>
+                        <li><strong>Task flows prevent confusion:</strong> Mapping user journeys early ensured
+                            intuitive
+                            navigation and logical information architecture</li>
+                        <li><strong>Design systems save time:</strong> Building components first enabled consistent,
+                            efficient design across all screens</li>
+                        <li><strong>Color requires strategy:</strong> Balancing clean aesthetics with visual
+                            interest
+                            takes intentional planning and iteration</li>
+                        <li><strong>Iteration is essential:</strong> Moving from sketches → wireframes →
+                            high-fidelity
+                            allowed for refinement at each stage</li>
+                    </ul>
+                </div>
+                <div class="takeaway-card">
+                    <h3>Core UX Skills</h3>
+                    <ul>
+                        <li>End-to-end product design (concept to high-fidelity)</li>
+                        <li>Comprehensive branding and visual identity development</li>
+                        <li>Competitive analysis and market research</li>
+                        <li>User persona development and empathy mapping</li>
+                        <li>Task flow mapping and information architecture</li>
+                        <li>Design system creation and component libraries</li>
+                        <li>High-fidelity prototyping in Figma</li>
+                        <li>Responsive web design principles</li>
+                        <li>Strategic color theory and typography</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-left">
+                <h3 class="footer-cta">Interested in working together?</h3>
+                <p class="footer-description">
+                    I’m currently open to new opportunities. Questions or just want to say hi? I’d love to connect with
+                    you!
+                </p>
+                <p class="copyright">@2026 All rights reserved. Made with <span
+                        style="color:var(--accent-color)">♥</span> by Marion.</p>
+            </div>
+            <div class="footer-right">
+                <a href="mailto:marion@krowczyk.com" class="social-button" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Say Hello</span>
+                </a>
+                <a href="https://www.linkedin.com/in/marionkrowczyk/" target="_blank" class="social-button"
+                    aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span>Connect on LinkedIn</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
