@@ -5,15 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Marion Krowczyk | Home</title>
+    <meta name="description" content="Marion Krowczyk is a computer science student with a strong interest in data and design.">
+    <!-- Link previews (LinkedIn, Slack, iMessage...). Images are 1200x630 in assets/og/ -->
+    <link rel="canonical" href="https://marionkrowczyk.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Marion Krowczyk">
+    <meta property="og:title" content="Marion Krowczyk | Portfolio">
+    <meta property="og:description" content="Marion Krowczyk is a computer science student with a strong interest in data and design.">
+    <meta property="og:url" content="https://marionkrowczyk.com/">
+    <meta property="og:image" content="https://marionkrowczyk.com/assets/og/home.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Marion Krowczyk’s portfolio: “Hello World! I’m Marion.” beside a pixel art globe">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap"
         rel="stylesheet">
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+    <!-- Site content, sound effects, icons, shared header/footer + theme (must load before <body>) -->
+    <script src="content.js"></script>
+    <script src="sounds.js"></script>
+    <script src="icons.js"></script>
+    <script src="components.js"></script>
     <!-- Favicons -->
     <link rel="icon" type="image/png" href="favicons/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg" />
@@ -23,27 +39,7 @@
 </head>
 
 <body>
-    <nav class="navbar">
-        <div class="nav-content">
-            <button class="hamburger-menu" aria-label="Toggle Menu">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-            <!-- Theme Toggle for Mobile -->
-            <button id="theme-toggle-mobile" class="theme-toggle" aria-label="Toggle Dark Mode">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-            <div class="nav-links">
-                <a href="#top" class="nav-link">Home</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <!--<a href="about.html" class="nav-link">About</a>-->
-                <!-- Theme Toggle for Desktop -->
-                <button id="theme-toggle-desktop" class="theme-toggle" aria-label="Toggle Dark Mode">
-                    <i class="fa-solid fa-moon"></i>
-                </button>
-            </div>
-        </div>
-    </nav>
+    <site-nav home></site-nav>
 
     <main>
         <section id="home" class="hero-section">
@@ -54,117 +50,36 @@
                     I’m a computer science student with a strong interest in data and design. I enjoy building products
                     that work well, look good, and make complex ideas easier and enjoyable to use.
                 </p>
-                <a href="https://www.linkedin.com/in/marionkrowczyk/" target="_blank" class="cta-button"
-                    aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i>more about me</a>
+                <a href="https://www.linkedin.com/in/marionkrowczyk/" target="_blank" rel="noopener" class="cta-button"
+                    aria-label="More about me on LinkedIn"><svg-icon name="linkedin"></svg-icon>more about me</a>
             </div>
             <div class="hero-visual">
-                <div class="pixel-globe-container">
-                    <div class="globe-sprite"></div>
-                </div>
+                <div class="pixel-sprite globe-sprite" role="img" aria-label="Spinning pixel art globe"></div>
             </div>
-            <div class="scroll-arrow-container">
-                <div class="scroll-arrow"></div>
-            </div>
+            <a href="#experience" class="scroll-arrow-container" aria-label="Scroll to experience">
+                <span class="pixel-sprite scroll-arrow" aria-hidden="true"></span>
+            </a>
         </section>
 
         <section id="experience" class="experience-section">
             <h2>My Experience</h2>
+            <!-- Content comes from content.js -->
             <div class="experience-container">
-                <div class="timeline-nav">
-                    <div class="timeline-item active" data-year="2025">
-                        <span class="year-label">2025</span>
-                        <div class="folder-icon closed"></div>
-                        <div class="folder-icon open"></div>
-                    </div>
-                    <div class="timeline-line"></div>
-                    <div class="timeline-item" data-year="2024">
-                        <span class="year-label">2024</span>
-                        <div class="folder-icon closed"></div>
-                        <div class="folder-icon open"></div>
-                    </div>
-                    <div class="timeline-line"></div>
-                    <div class="timeline-item" data-year="2022">
-                        <span class="year-label">2022</span>
-                        <div class="folder-icon closed"></div>
-                        <div class="folder-icon open"></div>
-                    </div>
+                <div class="timeline-nav pixel-scale" id="experience-timeline" role="tablist" aria-label="Experience by year">
                 </div>
-                <div class="experience-content-display">
-                    <!-- Template content -->
-                    <div class="content-card">
-                        <h3>Date Placeholder</h3>
-                        <h4>Role Placeholder</h4>
-                        <p>Description of the experience.</p>
-                        <div class="skills-tags">
-                            <span class="tag">Skill 1</span>
-                            <span class="tag">Skill 2</span>
-                        </div>
-                    </div>
-                </div>
+                <div class="experience-content-display" id="experience-panels"></div>
             </div>
         </section>
 
         <section id="projects" class="projects-section">
             <h2>Projects</h2>
             <p class="section-subtitle">Projects from coursework, certifications, and personal exploration.</p>
-            <div class="projects-grid">
-                <!-- Project Cards -->
-                <article class="project-card">
-                    <img src="assets/portfolio-cover.png" alt="Portfolio Website" class="project-image">
-                    <div class="project-info">
-                        <h3>This Website!</h3>
-                        <p>Designed in Figma and developed through experimentation with Google Antigravity.</p>
-                        <a href="https://github.com/marbearko/Portfolio-Website" target="_blank"
-                            class="case-study-btn">Github
-                            <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left: 5px;"></i>
-                        </a>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <img src="assets/calorime-cover.jpg" alt="CaloriMe" class="project-image">
-                    <div class="project-info">
-                        <h3>CaloriMe</h3>
-                        <p>A calorie-tracking mobile app designed for a UI/UX course project.</p>
-                        <a href="calorime.html" class="case-study-btn">case study</a>
-                    </div>
-                </article>
-                <article class="project-card">
-                    <img src="assets/google-ux-cover.png" alt="Google UX Design" class="project-image"
-                        style="object-position: top;">
-                    <div class="project-info">
-                        <h3>Google UX Design</h3>
-                        <p>Three introductory UI/UX projects exploring user research, wireframing, and prototyping.</p>
-                        <a href="googleux.html" class="case-study-btn">case study</a>
-                    </div>
-                </article>
-            </div>
+            <!-- Content comes from content.js -->
+            <div class="projects-grid" id="projects-grid"></div>
         </section>
     </main>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-left">
-                <h3 class="footer-cta">Interested in working together?</h3>
-                <p class="footer-description">
-                    I’m currently open to new opportunities. Questions or just want to say hi? I’d love to connect with
-                    you!
-                </p>
-                <p class="copyright">@2026 All rights reserved. Made with <span
-                        style="color:var(--accent-color)">♥</span> by Marion.</p>
-            </div>
-            <div class="footer-right">
-                <a href="mailto:marion@krowczyk.com" class="social-button" aria-label="Email">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span>Say Hello</span>
-                </a>
-                <a href="https://www.linkedin.com/in/marionkrowczyk/" target="_blank" class="social-button"
-                    aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin"></i>
-                    <span>Connect on LinkedIn</span>
-                </a>
-            </div>
-        </div>
-    </footer>
+    <site-footer></site-footer>
 
     <script src="script.js"></script>
 </body>

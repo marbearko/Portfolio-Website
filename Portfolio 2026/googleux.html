@@ -5,15 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Marion Krowczyk | Google UX Design</title>
+    <meta name="description" content="Three hands-on UX projects from the Google UX Design certificate, building a foundation in research, accessibility, and responsive design.">
+    <!-- Link previews (LinkedIn, Slack, iMessage...). Images are 1200x630 in assets/og/ -->
+    <link rel="canonical" href="https://marionkrowczyk.com/googleux.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Marion Krowczyk">
+    <meta property="og:title" content="Google UX Design Specialization | Marion Krowczyk">
+    <meta property="og:description" content="Three hands-on UX projects from the Google UX Design certificate, building a foundation in research, accessibility, and responsive design.">
+    <meta property="og:url" content="https://marionkrowczyk.com/googleux.html">
+    <meta property="og:image" content="https://marionkrowczyk.com/assets/og/googleux.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Google UX Design Specialization case study by Marion Krowczyk">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap"
         rel="stylesheet">
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+    <!-- Site content, sound effects, icons, shared header/footer + theme (must load before <body>) -->
+    <script src="content.js"></script>
+    <script src="sounds.js"></script>
+    <script src="icons.js"></script>
+    <script src="components.js"></script>
     <!-- Favicons -->
     <link rel="icon" type="image/png" href="favicons/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg" />
@@ -23,27 +39,7 @@
 </head>
 
 <body>
-    <nav class="navbar">
-        <div class="nav-content">
-            <button class="hamburger-menu" aria-label="Toggle Menu">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-            <!-- Theme Toggle for Mobile -->
-            <button id="theme-toggle-mobile" class="theme-toggle" aria-label="Toggle Dark Mode">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-            <div class="nav-links">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="index.html#experience" class="nav-link">Experience</a>
-                <a href="index.html#projects" class="nav-link">Projects</a>
-                <!--<a href="about.html" class="nav-link">About</a>-->
-                <!-- Theme Toggle for Desktop -->
-                <button id="theme-toggle-desktop" class="theme-toggle" aria-label="Toggle Dark Mode">
-                    <i class="fa-solid fa-moon"></i>
-                </button>
-            </div>
-        </div>
-    </nav>
+    <site-nav current="projects"></site-nav>
 
     <main>
         <!-- Case Study Hero -->
@@ -82,7 +78,7 @@
                     building, and the critical importance of accessibility in design. This project taught me that
                     designing for users with disabilities and diverse needs isn't an afterthought—it's essential from
                     the very beginning.</p>
-                <a href="#project-1" class="arrow-link" aria-label="Go to Fulla Beans Cafe Project"></a>
+                <a href="#project-1" class="pixel-sprite arrow-link" aria-label="Go to Fulla Beans Cafe Project"></a>
             </div>
 
             <div class="learning-project-row">
@@ -90,7 +86,7 @@
                     information architecture. I learned that the first design isn't always the best solution, and that
                     iteration based on user feedback is key to creating intuitive experiences across multiple device
                     types.</p>
-                <a href="#project-2" class="arrow-link" aria-label="Go to UniNet Connect Project"></a>
+                <a href="#project-2" class="pixel-sprite arrow-link" aria-label="Go to UniNet Connect Project"></a>
             </div>
 
             <div class="learning-project-row">
@@ -98,7 +94,7 @@
                     assumptions and reinforced that users often need more robust solutions than we initially imagine. I
                     learned that conducting usability studies at every stage of development dramatically increases the
                     chances of creating a successful product.</p>
-                <a href="#project-3" class="arrow-link" aria-label="Go to Medify Project"></a>
+                <a href="#project-3" class="pixel-sprite arrow-link" aria-label="Go to Medify Project"></a>
             </div>
 
             <div class="key-insight-card">
@@ -110,7 +106,7 @@
         </section>
 
         <!-- Project 1: Fulla Beans Cafe -->
-        <section id="project-1" class="case-study-project">
+        <section id="project-1" class="case-study-project section-alt">
             <div class="container">
                 <div class="case-study-project-header">
                     <h2 class="case-study-project-title">Project 1: Fulla Beans Cafe Ordering App</h2>
@@ -160,7 +156,7 @@
                 </ul>
 
                 <div class="project-mockup-large">
-                    <img src="assets/fullabeans-mockups.png" alt="Fulla Beans Cafe App">
+                    <img src="assets/web/fullabeans-mockups.webp" alt="Five Fulla Beans Cafe app screens: home with rewards and limited time offers, a black coffee customization page, the cart, checkout with pickup time and payment, and an order confirmation" width="2400" height="960" loading="lazy" decoding="async">
                 </div>
                 <span class="project-mockup-subtitle">Key mockups for Fulla Beans Cafe App</span>
 
@@ -227,7 +223,7 @@
                 </ul>
 
                 <div class="project-mockup-large">
-                    <img src="assets/uninet-mockups.png" alt="UniNet Connect Website">
+                    <img src="assets/web/uninet-mockups.webp" alt="UniNet Connect home page in desktop and mobile layouts, showing a featured investing event, upcoming events, recommended student profiles, and study groups" width="2400" height="1490" loading="lazy" decoding="async">
                 </div>
                 <span class="project-mockup-subtitle">Responsive design variations for UniNet Connect</span>
 
@@ -240,7 +236,7 @@
         </section>
 
         <!-- Project 3: Medify -->
-        <section id="project-3" class="case-study-project">
+        <section id="project-3" class="case-study-project section-alt">
             <div class="container">
                 <div class="case-study-project-header">
                     <h2 class="case-study-project-title">Project 3: Medify - Medication Reminder App & Responsive
@@ -300,7 +296,7 @@
                 </ul>
 
                 <div class="project-mockup-large">
-                    <img src="assets/medify-mockups.png" alt="Medify App">
+                    <img src="assets/web/medify-mockups.webp" alt="Medify on phone, tablet, and desktop: a weekly date picker, a monthly calendar, today’s medication reminders with checkboxes, and a weekly schedule" width="2400" height="960" loading="lazy" decoding="async">
                 </div>
                 <span class="project-mockup-subtitle">Medify homepage and responsive layouts</span>
 
@@ -362,32 +358,10 @@
             </div>
         </section>
 
+        <next-project></next-project>
     </main>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-left">
-                <h3 class="footer-cta">Interested in working together?</h3>
-                <p class="footer-description">
-                    I’m currently open to new opportunities. Questions or just want to say hi? I’d love to connect with
-                    you!
-                </p>
-                <p class="copyright">@2026 All rights reserved. Made with <span
-                        style="color:var(--accent-color)">♥</span> by Marion.</p>
-            </div>
-            <div class="footer-right">
-                <a href="mailto:marion@krowczyk.com" class="social-button" aria-label="Email">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span>Say Hello</span>
-                </a>
-                <a href="https://www.linkedin.com/in/marionkrowczyk/" target="_blank" class="social-button"
-                    aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin"></i>
-                    <span>Connect on LinkedIn</span>
-                </a>
-            </div>
-        </div>
-    </footer>
+    <site-footer></site-footer>
 
     <script src="script.js"></script>
 </body>

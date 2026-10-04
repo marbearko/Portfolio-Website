@@ -5,15 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CaloriMe Case Study | Marion Krowczyk</title>
+    <meta name="description" content="An AI-powered calorie tracking app designed to support healthy habits through gamification and community-driven motivation. A UI/UX case study by Marion Krowczyk.">
+    <!-- Link previews (LinkedIn, Slack, iMessage...). Images are 1200x630 in assets/og/ -->
+    <link rel="canonical" href="https://marionkrowczyk.com/calorime.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Marion Krowczyk">
+    <meta property="og:title" content="CaloriMe Mobile App | Marion Krowczyk">
+    <meta property="og:description" content="An AI-powered calorie tracking app designed to support healthy habits through gamification and community-driven motivation. A UI/UX case study by Marion Krowczyk.">
+    <meta property="og:url" content="https://marionkrowczyk.com/calorime.html">
+    <meta property="og:image" content="https://marionkrowczyk.com/assets/og/calorime.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="CaloriMe Mobile App case study by Marion Krowczyk">
+    <meta name="twitter:card" content="summary_large_image">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap"
         rel="stylesheet">
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+    <!-- Site content, sound effects, icons, shared header/footer + theme (must load before <body>) -->
+    <script src="content.js"></script>
+    <script src="sounds.js"></script>
+    <script src="icons.js"></script>
+    <script src="components.js"></script>
     <!-- Favicons -->
     <link rel="icon" type="image/png" href="favicons/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg" />
@@ -23,27 +39,7 @@
 </head>
 
 <body class="calorime-case-study">
-    <nav class="navbar">
-        <div class="nav-content">
-            <button class="hamburger-menu" aria-label="Toggle Menu">
-                <i class="fa-solid fa-bars"></i>
-            </button>
-            <!-- Theme Toggle for Mobile -->
-            <button id="theme-toggle-mobile" class="theme-toggle" aria-label="Toggle Dark Mode">
-                <i class="fa-solid fa-moon"></i>
-            </button>
-            <div class="nav-links">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="index.html#experience" class="nav-link">Experience</a>
-                <a href="index.html#projects" class="nav-link">Projects</a>
-                <!--<a href="about.html" class="nav-link">About</a>-->
-                <!-- Theme Toggle for Desktop -->
-                <button id="theme-toggle-desktop" class="theme-toggle" aria-label="Toggle Dark Mode">
-                    <i class="fa-solid fa-moon"></i>
-                </button>
-            </div>
-        </div>
-    </nav>
+    <site-nav current="projects"></site-nav>
 
     <main>
         <!-- Case Study Hero -->
@@ -69,7 +65,7 @@
 
                 <div class="mockup-container">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-cover.jpg" alt="CaloriMe" class="project-image">
+                        <img src="assets/web/calorime-cover.webp" alt="Collage of CaloriMe app screens on an orange background: the daily calorie ring, meal scan results, challenges, friend suggestions, and a profile page" class="project-image" width="2400" height="1372" fetchpriority="high">
                     </div>
                 </div>
             </div>
@@ -111,7 +107,7 @@
 
         <!-- Design Process -->
         <section class="full-width-image-section">
-            <img src="assets/design-process.png" alt="Design Process Framework">
+            <img src="assets/web/design-process.webp" alt="Design process diagram with five connected steps: Empathize, Define, Ideate, Prototype, and Test" width="2400" height="1372" loading="lazy" decoding="async">
         </section>
 
         <!-- Phase 1: Research & Discovery -->
@@ -133,12 +129,8 @@
                     <div class="competitor-card">
                         <h3>MyFitnessPal</h3>
                         <div class="competitor-rating">
-                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-regular fa-star"></i><i class="fa-regular fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
-                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
+                            <span>Aesthetics: <star-rating value="2"></star-rating></span>
+                            <span> | UX: <star-rating value="3"></star-rating></span>
                         </div>
                         <h4 class="card-subtitle">Strengths:</h4>
                         <ul>
@@ -157,12 +149,8 @@
                     <div class="competitor-card">
                         <h3>Cronometer</h3>
                         <div class="competitor-rating">
-                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
-                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
+                            <span>Aesthetics: <star-rating value="4"></star-rating></span>
+                            <span> | UX: <star-rating value="4"></star-rating></span>
                         </div>
                         <h4 class="card-subtitle">Strengths:</h4>
                         <ul>
@@ -182,12 +170,8 @@
                     <div class="competitor-card">
                         <h3>Lifesum</h3>
                         <div class="competitor-rating">
-                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i></span>
-                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
+                            <span>Aesthetics: <star-rating value="5"></star-rating></span>
+                            <span> | UX: <star-rating value="4"></star-rating></span>
                         </div>
                         <h4 class="card-subtitle">Strengths:</h4>
                         <ul>
@@ -208,12 +192,8 @@
                     <div class="competitor-card">
                         <h3>Habitica</h3>
                         <div class="competitor-rating">
-                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
-                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
+                            <span>Aesthetics: <star-rating value="4"></star-rating></span>
+                            <span> | UX: <star-rating value="4"></star-rating></span>
                         </div>
                         <h4 class="card-subtitle">Strengths:</h4>
                         <ul>
@@ -231,12 +211,8 @@
                     <div class="competitor-card">
                         <h3>Fitbit</h3>
                         <div class="competitor-rating">
-                            <span>Aesthetics: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
-                            <span> | UX: <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
-                                    class="fa-regular fa-star"></i></span>
+                            <span>Aesthetics: <star-rating value="3"></star-rating></span>
+                            <span> | UX: <star-rating value="4"></star-rating></span>
                         </div>
                         <h4 class="card-subtitle">Strengths:</h4>
                         <ul>
@@ -278,7 +254,7 @@
                         </p>
                     </div>
                     <div class="split-container-image">
-                        <img src="assets/calorime-research.png" alt="Visual Research Collage">
+                        <img src="assets/web/calorime-research.webp" alt="Mood board of nine calorie-tracking and wellness app designs used as visual inspiration, featuring progress rings, food photos, and soft color palettes" width="1600" height="1592" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -291,7 +267,7 @@
                     and goals, which I then combined into a single representative user persona.</p>
                 <div class="mockup-container transparent-mockup">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-persona.png" alt="Jamie: CaloriMe Persona" class="project-image">
+                        <img src="assets/web/calorime-persona.webp" alt="Persona for Jamie, 28, a marketing coordinator in Chicago described as an active businesswoman. Quote: “I’m all for staying fit, but it sometimes feels like homework.” Goals: build lasting habits and understand nutrition without tedious counting. Pain points: too much manual input, staying on track when busy, estimating calories when eating out, and apps that are either overwhelming or too shallow. Favorite brands: Strava, Nike, Apple, and Sweetgreen." class="project-image" width="2400" height="1372" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -299,7 +275,7 @@
         </section>
 
         <!-- Phase 2: Define & Ideate -->
-        <section class=case-study-project>
+        <section class="case-study-project">
             <div class="container">
                 <div class="case-study-project-header">
                     <h2 class="case-study-project-title">Phase 2: Define & Ideate</h2>
@@ -311,7 +287,7 @@
 
                 <div class="mockup-container transparent-mockup">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-user-flows.png" alt="CaloriMe User Flows" class="project-image">
+                        <img src="assets/web/calorime-user-flows.webp" alt="Four task flow diagrams starting from the homepage: logging dinner with the AI scanner, adding a friend and joining a challenge, redeeming a reward, and viewing last month’s progress" class="project-image" width="2040" height="1549" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -319,7 +295,7 @@
         </section>
 
         <!-- Phase 3: Branding & Visual Identity -->
-        <section class=case-study-project>
+        <section class="case-study-project">
             <div class="container">
                 <div class="case-study-project-header">
                     <h2 class="case-study-project-title">Phase 3: Branding & Visual Identity</h2>
@@ -336,7 +312,7 @@
 
                 <div class="mockup-container transparent-mockup">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-branding.png" alt="CaloriMe User Flows" class="project-image">
+                        <img src="assets/web/calorime-branding.webp" alt="Branding exploration: twelve typeface samples of the CaloriMe name, about 25 hand-drawn logo sketches, the chosen typefaces Comfortaa and DM Sans, and an orange, green, and yellow color palette" class="project-image" width="2400" height="1370" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -348,7 +324,7 @@
 
                 <div class="mockup-container transparent-mockup">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-logo.png" alt="CaloriMe Logo" class="project-image">
+                        <img src="assets/web/calorime-logo.webp" alt="Final CaloriMe logo: a plate divided into green, yellow, and orange food-group sections beside the CaloriMe wordmark in orange, plus an app icon showing an apple, toast, and broccoli on a plate" class="project-image" width="2384" height="691" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -357,11 +333,11 @@
 
         <!-- Visual Design -->
         <section class="full-width-image-section">
-            <img src="assets/visual-design.png" alt="Visual Design">
+            <img src="assets/web/visual-design.webp" alt="Visual Design divider showing three style cards in orange, yellow, and green, each with color swatches and type samples" width="2400" height="1372" loading="lazy" decoding="async">
         </section>
 
         <!-- Phase 4: Wireframing & Prototyping -->
-        <section class=case-study-project>
+        <section class="case-study-project">
             <div class="container">
                 <div class="case-study-project-header">
                     <h2 class="case-study-project-title">Phase 4: Wireframing & Prototyping</h2>
@@ -387,7 +363,7 @@
                         </ul>
                     </div>
                     <div class="split-container-image">
-                        <img src="assets/calorime-wireframes.png" alt="Low-Fidelity Wireframe Sketches">
+                        <img src="assets/web/calorime-wireframes.webp" alt="Hand-drawn wireframe sketches for four tasks: logging a meal with the AI scanner, adding a friend and joining a challenge, viewing last month’s progress, and redeeming a reward" width="1600" height="1078" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -401,8 +377,8 @@
                 <h5>Key Wireframe Screens</h5>
                 <div class="mockup-container transparent-mockup">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-lofi-mockups.png" alt="CaloriMe Low-Fidelity Mockups"
-                            class="project-image">
+                        <img src="assets/web/calorime-lofi-mockups.webp" alt="Eight grayscale digital wireframes: home dashboard, rewards, challenge info, weekly progress charts, profile, camera scanner, a friend’s profile, and the community page"
+                            class="project-image" width="2400" height="1782" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -432,7 +408,7 @@
                 <h5>Component Library</h5>
                 <div class="mockup-container transparent-mockup">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-design-system.png" alt="CaloriMe Design System" class="project-image">
+                        <img src="assets/web/calorime-design-system.webp" alt="CaloriMe design system: color palette of reds, oranges, greens, yellows, and grays with hex codes; type scale using Comfortaa and DM Sans; navigation bar, button styles, and an icon set" class="project-image" width="2400" height="1432" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -440,12 +416,12 @@
                 <p class="prototype-link">
                     Access the Figma mobile app prototype <a
                         href="https://www.figma.com/proto/uzGuRCcMFEkEUNPXlSTjoA/CaloriMe?node-id=261-1335&t=GPIx3oSS6pJ6lbah-1"
-                        target="_blank">here</a>
+                        target="_blank" rel="noopener">here</a>
                 </p>
                 <div class="mockup-container transparent-mockup">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-hifi-mockups.png" alt="CaloriMe High-Fidelity Mockups"
-                            class="project-image">
+                        <img src="assets/web/calorime-hifi-mockups.webp" alt="High-fidelity CaloriMe screens: home dashboard with calorie ring, meal scanner, profile, challenges, community, rewards, progress charts, and notifications"
+                            class="project-image" width="2400" height="1362" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -513,8 +489,8 @@
                     value proposition.</p>
                 <div class="mockup-container transparent-mockup">
                     <div class="mockup-placeholder">
-                        <img src="assets/calorime-responsive-design.png" alt="CaloriMe Responsive Design"
-                            class="project-image">
+                        <img src="assets/web/calorime-responsive-design.webp" alt="CaloriMe landing page shown on a laptop, tablet, and phone, with the headline “Track Smarter. Stay Motivated. Live Healthier.” and app store buttons"
+                            class="project-image" width="2400" height="1372" loading="lazy" decoding="async">
                     </div>
                 </div>
 
@@ -602,32 +578,10 @@
             </div>
         </section>
 
+        <next-project></next-project>
     </main>
 
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-left">
-                <h3 class="footer-cta">Interested in working together?</h3>
-                <p class="footer-description">
-                    I’m currently open to new opportunities. Questions or just want to say hi? I’d love to connect with
-                    you!
-                </p>
-                <p class="copyright">@2026 All rights reserved. Made with <span
-                        style="color:var(--accent-color)">♥</span> by Marion.</p>
-            </div>
-            <div class="footer-right">
-                <a href="mailto:marion@krowczyk.com" class="social-button" aria-label="Email">
-                    <i class="fa-solid fa-envelope"></i>
-                    <span>Say Hello</span>
-                </a>
-                <a href="https://www.linkedin.com/in/marionkrowczyk/" target="_blank" class="social-button"
-                    aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin"></i>
-                    <span>Connect on LinkedIn</span>
-                </a>
-            </div>
-        </div>
-    </footer>
+    <site-footer></site-footer>
 
     <script src="script.js"></script>
 </body>

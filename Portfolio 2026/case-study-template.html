@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<!--
+    CASE STUDY TEMPLATE
+    1. Duplicate this file and rename it (e.g. myproject.html)
+    2. Replace the placeholder text/images, delete blocks you don't need,
+       and copy blocks you need more of
+    3. Shrink your images with ./optimize-images.sh and use the
+       assets/web/*.webp copies in the src attributes. Give every image an
+       alt text describing what's in it (for screen readers). Images are
+       automatically click-to-enlarge.
+    4. Update the description and link preview tags below: replace
+       "your-page.html" with the file name and add a 1200x630 preview image
+       (a screenshot of the top of the page works well) to assets/og/
+    5. Remove the "noindex" meta tag below
+    6. Add the project to the `projects` list in content.js so it shows up
+       on the home page and in the "Next project" links
+-->
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Project Name | Marion Krowczyk</title>
+    <meta name="description" content="One or two sentences summarizing the project.">
+    <!-- Link previews (LinkedIn, Slack, iMessage...). Images are 1200x630 in assets/og/ -->
+    <link rel="canonical" href="https://marionkrowczyk.com/your-page.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Marion Krowczyk">
+    <meta property="og:title" content="Project Name | Marion Krowczyk">
+    <meta property="og:description" content="One or two sentences summarizing the project.">
+    <meta property="og:url" content="https://marionkrowczyk.com/your-page.html">
+    <meta property="og:image" content="https://marionkrowczyk.com/assets/og/your-page.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Describe the preview image">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Site content, sound effects, icons, shared header/footer + theme (must load before <body>) -->
+    <script src="content.js"></script>
+    <script src="sounds.js"></script>
+    <script src="icons.js"></script>
+    <script src="components.js"></script>
+    <!-- Favicons -->
+    <link rel="icon" type="image/png" href="favicons/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicons/favicon.svg" />
+    <link rel="shortcut icon" href="favicons/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicons/apple-touch-icon.png" />
+    <link rel="manifest" href="favicons/site.webmanifest" />
+</head>
+
+<body>
+    <site-nav current="projects"></site-nav>
+
+    <main>
+        <!-- Hero banner -->
+        <section class="case-study-hero">
+            <div class="case-study-hero-wrapper">
+                <h1>Project Name</h1>
+                <p class="case-study-hero-description">One or two sentences summarizing the project.</p>
+                <div class="meta-cards-container">
+                    <div class="meta-card">
+                        <h3>TIMELINE</h3>
+                        <p>Season Year</p>
+                    </div>
+                    <div class="meta-card">
+                        <h3>ROLE</h3>
+                        <p>Your Role</p>
+                    </div>
+                    <div class="meta-card">
+                        <h3>TOOLS</h3>
+                        <p>Figma, ...</p>
+                    </div>
+                </div>
+                <!-- Optional cover image (delete this block if not needed) -->
+                <div class="mockup-container">
+                    <img src="assets/your-cover.jpg" alt="Describe the image" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+
+        <!-- Overview cards (add or remove .overview-card blocks freely) -->
+        <section class="project-overview">
+            <h2>Project Overview</h2>
+            <div class="overview-grid">
+                <div class="overview-card">
+                    <h3>THE PROBLEM</h3>
+                    <ul>
+                        <li>Point one</li>
+                        <li>Point two</li>
+                    </ul>
+                </div>
+                <div class="overview-card">
+                    <h3>THE SOLUTION</h3>
+                    <ul>
+                        <li>Point one</li>
+                        <li>Point two</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- A phase / chapter. Add "section-alt" to alternate the tinted background -->
+        <section class="case-study-project section-alt">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Phase 1: Research</h2>
+                    <p class="case-study-project-subtitle">Optional subtitle</p>
+                </div>
+
+                <div class="case-study-challenge-box">
+                    <h3>The Challenge</h3>
+                    <ul>
+                        <li>Point one</li>
+                    </ul>
+                </div>
+
+                <h4>Subheading</h4>
+                <p>Body text.</p>
+
+                <!-- Text beside an image -->
+                <div class="split-container">
+                    <div class="split-container-text">
+                        <p>Text that sits next to the image.</p>
+                    </div>
+                    <div class="split-container-image">
+                        <img src="assets/your-image.png" alt="Describe the image" loading="lazy" decoding="async">
+                    </div>
+                </div>
+
+                <!-- Large framed image with a caption -->
+                <div class="project-mockup-large">
+                    <img src="assets/your-mockups.png" alt="Describe the image" loading="lazy" decoding="async">
+                </div>
+                <span class="project-mockup-subtitle">Caption for the image</span>
+
+                <!-- Image without a frame -->
+                <div class="mockup-container transparent-mockup">
+                    <img src="assets/your-diagram.png" alt="Describe the image" loading="lazy" decoding="async">
+                </div>
+
+                <div class="key-insight-card">
+                    <h3>KEY INSIGHT</h3>
+                    <p>A highlighted takeaway.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="case-study-project">
+            <div class="container">
+                <div class="case-study-project-header">
+                    <h2 class="case-study-project-title">Phase 2: Design</h2>
+                </div>
+                <p>Body text.</p>
+            </div>
+        </section>
+
+        <!-- Takeaways -->
+        <section class="project-overview">
+            <h2>Key Takeaways & Skills Developed</h2>
+            <div class="overview-grid">
+                <div class="takeaway-card">
+                    <h3>What I Learned</h3>
+                    <ul>
+                        <li><strong>Lesson:</strong> explanation</li>
+                    </ul>
+                </div>
+                <div class="takeaway-card">
+                    <h3>Core Skills</h3>
+                    <div class="skills-tags">
+                        <span class="tag">Skill</span>
+                        <span class="tag">Skill</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <next-project></next-project>
+    </main>
+
+    <site-footer></site-footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
